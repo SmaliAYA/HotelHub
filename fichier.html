@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HotelHub</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+ 
+  <header class="nav">
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-icon"><span>H</span></div>
+        <span class="logo-name">Hotel<span class="logo-gold">Hub</span></span>
+      </div>
+
+      <nav class="menue">
+        <a href="#" class="menue-link active">Home</a>
+        <a href="#hotels" class="menue-link">Hotels</a>
+        <a href="#">Destinations</a>
+        <a href="#">Offres</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <div class="auth">
+        <a href="#" class="btn-login">Sign in</a>
+        <a href="signUp.html" class="btn-signup">Sign up</a>
+
+      </div>
+
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#">Home</a>
+      <a href="#hotels">Hotels</a>
+      <a href="#">Destinations</a>
+      <a href="#">Offres</a>
+      <a href="#">Contact</a>
+      <div class="mobile-auth">
+        <a href="#" class="btn-login">Sign in</a>
+       <a href="signUp.html" class="btn-signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+ 
+  <section class="hero">
+    <div class="hero-bg"></div> 
+
+    <div class="hero-text">
+      <p class="hero-label">Welcome to HotelHub</p>
+      <h1 class="hero-title">Find your<br/><em>ideal hotel</em></h1>
+      <p class="hero-sub">More than 50,000 hotels in 120 countries — book in seconds</p>
+
+
+      <div class="search">
+        <div class="search-item">
+          <span>Lieu</span>
+          <div>
+            <label>Destination</label>
+            <input type="text" placeholder="City, hotel or area…" />
+          </div>
+        </div>
+
+        <div class="search-divider"></div>
+
+        <div class="search-item">
+          <span>Calendrier</span>
+          <div>
+            <label>Arrival</label>
+            <input type="date" />
+          </div>
+        </div>
+
+        <div class="search-divider"></div>
+
+        <div class="search-item">
+          <span>Départ</span>
+          <div>
+            <label>Departure</label>
+            <input type="date" />
+          </div>
+        </div>
+
+        <div class="search-divider"></div>
+
+        <div class="search-item">
+          <span>Utilisateur</span>
+          <div>
+            <label>Guests</label>
+            <select>
+              <option>1 adult</option>
+              <option>2 adults</option>
+              <option>2 adults, 1 child</option>
+              <option>Group</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn-search">
+          <span>Recherche</span>
+        </button>
+      </div>
+
+      <div class="quick-filters">
+        <button class="tag active"><span>5 Stars</span></button>
+        <button class="tag"><span>Room availability and type </span></button>
+        <button class="tag"><span>Meal option</span></button>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="recommendations" id="hotels">
+    <div class="section-header">
+      <h2 class="section-title">Recommended Hotels</h2>
+      <p class="section-sub">Handpicked establishments for an unforgettable experience</p>
+    </div>
+
+    <div class="hotels-grid">
+     
+      <article class="hotel-card">
+        <div class="card-img">
+          <img src="h8.jpg" alt="SOFITEL" />
+          <span class="tag-featured">Featured</span>
+          <button class="fav"><span>Favori</span></button>
+        </div>
+        <div class="card-body">
+          <h3 class="hotel-name">SOFITEL</h3>
+          <p class="hotel-location">Rabat, Maroc</p>
+          <div class="hotel-rating">⭐⭐⭐⭐⭐ 4.9</div>
+          <p class="hotel-price">3200 DH / nuit</p>
+        </div>
+      </article>
+
+  
+      <article class="hotel-card">
+        <div class="card-img">
+          <img src="h9.jpg" alt="Hotel Farah" />
+        </div>
+        <div class="card-body">
+          <h3 class="hotel-name">Hotel Farah</h3>
+          <p class="hotel-location">Tanger, Maroc</p>
+          <div class="hotel-rating">⭐⭐⭐⭐☆ 4.8</div>
+          <p class="hotel-price">3300 DH / nuit</p>
+        </div>
+      </article>
+
+
+      <article class="hotel-card">
+        <div class="card-img">
+          <img src="h11.avif" alt="Desert Rose" />
+        </div>
+        <div class="card-body">
+          <h3 class="hotel-name">Desert Rose</h3>
+          <p class="hotel-location">Marrakech, Maroc</p>
+          <div class="hotel-rating">⭐⭐⭐⭐☆ 4.7</div>
+          <p class="hotel-price">1800 DH / nuit</p>
+        </div>
+      </article>
+
+      <article class="hotel-card">
+        <div class="card-img">
+          <img src="h10.avif" alt="Le Casablanca Hotel" />
+        </div>
+        <div class="card-body">
+          <h3 class="hotel-name">Le Casablanca Hotel</h3>
+          <p class="hotel-location">Casablanca, Maroc</p>
+          <div class="hotel-rating">⭐⭐⭐⭐☆ 4.7</div>
+          <p class="hotel-price">3800 DH / nuit</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+
+<section id="room-avai">
+<h2> Check Room Availability</h2>
+<div class="calender-container">
+<label for="check in">Check-in</label>
+<input type="date" id="checkin">
+
+<label for="checkout">Check-out</label>
+<input type="date" id="checkout">
+
+<button id="check-avai">Check Availability</button>
+</div>
+
+<div id="avai-room"> Available room will appear here  </div>
+ <div class="hotels-grid">
+    <article class="hotel-card">
+      <div class="card-img">
+        <img src="rabat.jpg" alt="Standard Room" />
+        <span class="tag-featured">Standard</span>
+        <button class="fav"><span>Book Now</span></button>
+      </div>
+      <div class="card-body">
+        <h3 class="hotel-name">Standard Room</h3>
+        <p class="hotel-location">Rabat, Maroc</p>
+        <div class="hotel-rating">⭐⭐⭐⭐☆ 4.5</div>
+        <p class="hotel-price">1000 DH / nuit</p>
+      </div>
+    </article>
+
+    <article class="hotel-card">
+      <div class="card-img">
+        <img src="casa.jpg" alt="Deluxe Room" />
+        <span class="tag-featured">Deluxe</span>
+        <button class="fav"><span>Book Now</span></button>
+      </div>
+      <div class="card-body">
+        <h3 class="hotel-name">Deluxe Room</h3>
+        <p class="hotel-location">Casablanca, Maroc</p>
+        <div class="hotel-rating">⭐⭐⭐⭐⭐ 4.8</div>
+        <p class="hotel-price">1500 DH / nuit</p>
+      </div>
+    </article>
+   <article class="hotel-card">
+      <div class="card-img">
+        <img src="tanger.jpg" alt="Suite" />
+        <span class="tag-featured">Suite</span>
+        <button class="fav"><span>Book Now</span></button>
+      </div>
+      <div class="card-body">
+        <h3 class="hotel-name">Suite</h3>
+        <p class="hotel-location">Tanger, Maroc</p>
+        <div class="hotel-rating">⭐⭐⭐⭐⭐ 5.0</div>
+        <p class="hotel-price">3100DH / nuit</p>
+      </div>
+    </article>
+    <article class="hotel-card">
+      <div class="card-img">
+        <img src="kech.jpg" alt="Suite" />
+        <span class="tag-featured">Suite</span>
+        <button class="fav"><span>Book Now</span></button>
+      </div>
+      <div class="card-body">
+        <h3 class="hotel-name">Suite</h3>
+        <p class="hotel-location">Marrakech, Maroc</p>
+        <div class="hotel-rating">⭐⭐⭐⭐⭐ 5.0</div>
+        <p class="hotel-price">2500 DH / nuit</p>
+      </div>
+    </article>
+ </div>
+</section>
+<section id="disc">
+  <div class="sec-head">
+    <h2 class="sec-title">Available Discounts</h2>
+    <p class="sec-sub">Apply discont codes or see available promotions</p>
+  </div>
+  <div class="discounts-grid">
+    <article  class="discount-card">
+      <h3>Summer</h3>
+      <p>20% off on booking over 2000 DH</p>
+    </article>
+    <article class="discount-card">
+      <h3>WEEKEND15</h3>
+      <p>15% off on weekend stays</p>
+    </article>
+    <article class="discount-card">
+      <h3>NEWUSER10</h3>
+      <p>10% off for first-time users</p>
+    </article>
+  </div>
+</section>
+<section id="reser">
+  <div class="sec-hed">
+    <h2 class="sec-tit">Reservation & Payment</h2>
+    <p class="sec-sub"> Fill in your details and secure your booking</p>
+  </div>
+  <form class="reservation-form">
+    <label for="guest-name">Full Name:</label>
+    <input type="text" id="guest-name" placeholder="John Doe" required>
+
+    <label for="guest-email">Email:</label>
+    <input type="email" id="guest-email" placeholder="example@mail.com" required>
+<label for="room-type">Room Type:</label>
+    <select id="room-type">
+      <option>Standard Room</option>
+      <option>Deluxe Room</option>
+      <option>Suite</option>
+    </select>
+    <label for="dates">Check-in / Check-out:</label>
+    <input type="text" id="dates" placeholder="Select your dates" required>
+
+    <label for="discount-code">Discount Code:</label>
+    <input type="text" id="discount-code" placeholder="Enter code if any">
+    <h3>Payment</h3>
+
+    <label for="card-number">Virtual Card Number:</label>
+    <input type="text" id="card-number" placeholder="1234 5678 9012 3456" required>
+
+    <button type="submit">Confirm Reservation</button>
+  </section>
+  <section id="cancel-reservation">
+  <div class="section-header">
+    <h2 class="section-title">Cancel Reservation</h2>
+    <p class="section-sub">Review our cancellation policy and submit a request</p>
+  </div>
+
+  <div class="cancellation-policy">
+    <h3>Cancellation Policy</h3>
+    <ul>
+      <li>Free cancellation up to 48 hours before check-in.</li>
+      <li>50% charge if cancelled within 48 hours of check-in.</li>
+      <li>No refund after check-in date.</li>
+      <li>Special promotion bookings may have different rules; check your email confirmation.</li>
+    </ul>
+  </div>
+
+  <form class="cancel-form">
+    <label for="cancel-email">Enter Your Email:</label>
+    <input type="email" id="cancel-email" placeholder="example@mail.com" required>
+
+    <label for="reservation-id">Reservation ID:</label>
+    <input type="text" id="reservation-id" placeholder="ABC12345" required>
+
+    <button type="submit">Submit Cancellation</button>
+  </form>
+
+  <div id="cancel-confirmation" style="display:none;">
+    <p>Your cancellation request has been received. A confirmation email will be sent shortly.</p>
+  </div>
+</section>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="brand">
+        <div class="logo-icon"><span>H</span></div>
+        <span class="brand-name">Hotel<span class="brand-accent">Hub</span></span>
+      </div>
+      <p class="footer-copy">© 2025 HotelHub. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
